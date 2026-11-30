@@ -246,6 +246,18 @@ and stay unreviewed. In all, 16 093 of the 73 133 distinct values in the diction
 attribute names and 9 values in English (a row may carry both), each with the name it replaced (`old_hu` or `old_en`); the build checks that name before it applies a
 correction.
 
+## Changes from v0.5.1
+
+| v0.5.1 | v0.5.2 |
+|---|---|
+| Household Care in Hungarian "Háztartási tisztítás" (158 nodes) | "Háztartás" |
+
+The Hungarian name follows the shops' own: dm, Rossmann, Tesco, ecofamily and pelenka.hu all name the top level of their
+detergents, softeners and cleaners "Háztartás", and none says "háztartási tisztítás" (the breadcrumbs of 1 633 product
+pages of Persil, Lenor, Domestos, Cif, Bref and Pur, read from the FMCG study's kept pages on 2026-11-30). The operator,
+2026-11-30: "eleg rossz a haztartasi tisztitas, nem tul magyaros ... haztartas onmagaban jobb", then "ok" to the
+rename.
+
 ## Changes from v0.5.0
 
 | v0.5.0 | v0.5.1 |

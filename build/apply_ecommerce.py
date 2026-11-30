@@ -16,7 +16,7 @@ HU_SUB = {"Apparel": "Ruházat", "Bags & Accessories": "Táskák és kiegészít
           "Other Hobby & Leisure": "Egyéb hobbi és szabadidő", "Beverages": "Italok", "Food": "Étel",
           "Furniture": "Bútorok", "Homeware": "Lakberendezés", "Consumer Electronics": "Szórakoztató elektronika és IT",
           "Electrical Appliances": "Háztartási gépek", "Garden": "Kert", "Tools & Construction Supplies": "Szerszámok és építőanyagok",
-          "Vehicle Parts": "Járműalkatrészek", "Health Care": "Egészségmegőrzés", "Household Care": "Háztartási tisztítás",
+          "Vehicle Parts": "Járműalkatrészek", "Health Care": "Egészségmegőrzés", "Household Care": "Háztartás",
           "Personal Care": "Személyes ápolás"}
 explicit = {}
 for i in (1, 2, 3, 4, 5, 6, 7):
