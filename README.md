@@ -3,7 +3,7 @@
 A product category tree for webshop catalogues: one modern, market-wide tree with English and Hungarian names,
 built on Shopify's Standard Product Taxonomy v2026-08. Hungary first; other markets add their languages later.
 
-Version 0.5.0 (2026-10-27: the tree gaps, 57 own nodes for product types no node and no kind filter value held). Version 0.4.1 was 2026-10-27 (ruling II, ECDB first), version 0.4.0 was 2026-10-27 (e-commerce categories decided by rule, the Jev, review and the controller's rulings), version 0.3.1 was 2026-10-27 (fix round 1 of the v0.3.0 review), version 0.2 was 2026-10-26 (two fix rounds on 2026-10-27), version 0.1 was 2026-10-20.
+Version 0.5.3 (2026-12-02: two own nodes and the capsule form for laundry detergents, from the FMCG study). Version 0.5.2 was 2026-11-30 (Household Care is "Háztartás"), version 0.5.1 was 2026-10-27 (aliases and tree gaps). Version 0.5.0 was 2026-10-27 (the tree gaps, 57 own nodes for product types no node and no kind filter value held). Version 0.4.1 was 2026-10-27 (ruling II, ECDB first), version 0.4.0 was 2026-10-27 (e-commerce categories decided by rule, the Jev, review and the controller's rulings), version 0.3.1 was 2026-10-27 (fix round 1 of the v0.3.0 review), version 0.2 was 2026-10-26 (two fix rounds on 2026-10-27), version 0.1 was 2026-10-20.
 
 ## What is in it
 
@@ -245,6 +245,21 @@ and stay unreviewed. In all, 16 093 of the 73 133 distinct values in the diction
 `work/filter-renames.jsonl` holds 1 131 rows: 340 attribute names and 769 values corrected in Hungarian, 15
 attribute names and 9 values in English (a row may carry both), each with the name it replaced (`old_hu` or `old_en`); the build checks that name before it applies a
 correction.
+
+## Changes from v0.5.2
+
+| v0.5.2 | v0.5.3 |
+|---|---|
+| 509 own nodes (15 115 nodes) | 511 (15 117): Laundry Additives & Water Softeners ("Mosószeradalékok és vízlágyítók", under Laundry Supplies) and Toilet Rim Blocks & Fresheners ("WC-illatosítók", under Toilet Bowl Cleaners), each with its evidence in `own-nodes.jsonl` and 7 aliases in `aliases.jsonl` |
+| Laundry Detergent filtered by Chemical product form only, with no capsule value | plus Shopify's Fabric care product form (`filter-adds.jsonl`), whose Pods value is "Kapszulák" |
+| Fabric care product form in Hungarian "Textilápolási termék űrlapja" | "Textilápolószer formája" (`filter-renames.jsonl`) |
+
+The gaps came from labelling the FMCG study's products (read of 2026-11-16, 10 shops): water softeners and toilet rim
+blocks had no node, and the shops sort detergents by form with capsules among them. Six shops keep a laundry additive
+or water softener category and five a toilet freshener category (counts in each node's evidence). The operator,
+2026-12-02: "oke" to the list, including Shopify's existing form attribute instead of an own capsule value.
+
+Milk was not changed: Dairy Products > Milk already links to its one home under Beverages (since v0.3).
 
 ## Changes from v0.5.1
 
